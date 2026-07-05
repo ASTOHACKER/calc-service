@@ -26,22 +26,22 @@ app.get("/calculator/sub/:num1/:num2", (req, res) => {
   res.send(data);
 });
 
+//div
+app.get("/calculator/div/:num1/:num2", (req, res) => {
+  const num1 = parseInt(req.params.num1);
+  const num2 = parseInt(req.params.num2);
+  var data = {
+    answer: num1 / num2,
+  };
+  res.send(data);
+});
+
 //multi
 app.get("/calculator/multi/:num1/:num2", (req, res) => {
   const num1 = parseInt(req.params.num1);
   const num2 = parseInt(req.params.num2);
   var data = {
     answer: num1 * num2,
-  };
-  res.send(data);
-});
-
-//multi
-app.get("/calculator/multi/:num1/num2", (req, res) => {
-  const num1 = parseInt(req.params.num1);
-  const num2 = parseInt(req.params.num2);
-  var data = {
-    answer: num1 / num2,
   };
   res.send(data);
 });
